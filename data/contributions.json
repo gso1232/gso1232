@@ -1,6 +1,6 @@
 {
  "login": "gso1232",
- "generated": "2026-11-28T12:56Z",
+ "generated": "2026-11-29T13:18Z",
  "total": 11,
  "active_days": 6,
  "per_active_day": 1.8,
@@ -73,41 +73,6 @@
   }
  ],
  "days": [
-  {
-   "date": "2025-11-23",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-24",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-25",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-26",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-27",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-28",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-29",
-   "count": 0,
-   "level": 0
-  },
   {
    "date": "2025-11-30",
    "count": 0,
@@ -1925,6 +1890,11 @@
   },
   {
    "date": "2026-11-28",
+   "count": 0,
+   "level": 0
+  },
+  {
+   "date": "2026-11-29",
    "count": 0,
    "level": 0
   }

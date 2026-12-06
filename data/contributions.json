@@ -1,13 +1,13 @@
 {
  "login": "gso1232",
- "generated": "2026-12-05T13:16Z",
- "total": 11,
- "active_days": 6,
- "per_active_day": 1.8,
+ "generated": "2026-12-06T13:23Z",
+ "total": 57,
+ "active_days": 10,
+ "per_active_day": 5.7,
  "current_streak": {
-  "length": 0,
-  "start": null,
-  "end": null
+  "length": 1,
+  "start": "2026-12-06",
+  "end": "2026-12-06"
  },
  "longest_streak": {
   "length": 1,
@@ -15,14 +15,10 @@
   "end": "2026-06-22"
  },
  "best_day": {
-  "date": "2026-10-14",
-  "count": 5
+  "date": "2026-11-27",
+  "count": 23
  },
  "months": [
-  {
-   "month": "2025-11",
-   "count": 0
-  },
   {
    "month": "2025-12",
    "count": 0
@@ -69,49 +65,14 @@
   },
   {
    "month": "2026-11",
-   "count": 1
+   "count": 24
   },
   {
    "month": "2026-12",
-   "count": 0
+   "count": 23
   }
  ],
  "days": [
-  {
-   "date": "2025-11-30",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-01",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-02",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-03",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-04",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-05",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-06",
-   "count": 0,
-   "level": 0
-  },
   {
    "date": "2025-12-07",
    "count": 0,
@@ -1889,8 +1850,8 @@
   },
   {
    "date": "2026-11-27",
-   "count": 0,
-   "level": 0
+   "count": 23,
+   "level": 4
   },
   {
    "date": "2026-11-28",
@@ -1914,8 +1875,8 @@
   },
   {
    "date": "2026-12-02",
-   "count": 0,
-   "level": 0
+   "count": 16,
+   "level": 4
   },
   {
    "date": "2026-12-03",
@@ -1924,13 +1885,18 @@
   },
   {
    "date": "2026-12-04",
-   "count": 0,
-   "level": 0
+   "count": 2,
+   "level": 2
   },
   {
    "date": "2026-12-05",
    "count": 0,
    "level": 0
+  },
+  {
+   "date": "2026-12-06",
+   "count": 5,
+   "level": 4
   }
  ]
 }
